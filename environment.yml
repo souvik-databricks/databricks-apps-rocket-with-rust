@@ -1,0 +1,11 @@
+# Conda env for the Databricks Apps Rust runtime.
+# channel: conda-forge   |   pinned: rust 1.85.x
+# `compilers` provides gcc/binutils for crates with C build scripts (e.g. `ring` via rustls).
+# `pkg-config` is sometimes probed by -sys crates.
+name: rust-rocket-app
+channels:
+  - conda-forge
+dependencies:
+  - rust=1.90
+  - compilers
+  - pkg-config

@@ -1,0 +1,13 @@
+# Cargo build output (container builds to /tmp/target)
+/target
+
+# Backup files
+**/*.rs.bk
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Databricks bundle state
+.databricks/
